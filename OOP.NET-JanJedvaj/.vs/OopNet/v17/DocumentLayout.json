@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\wpfapp\\settingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\settingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\formsapp\\confirmform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\confirmform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\utilities\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\utilities\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\wpfapp\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\repository\\apirepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\repository\\apirepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\repository\\filerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\repository\\filerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\formsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\wpfapp\\confirmwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\confirmwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\wpfapp\\confirmwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\confirmwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\confirmform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\confirmform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\models\\languages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\models\\languages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\formutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\formutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\repository\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\repository\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\wpfapp\\playerpicture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\playerpicture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\wpfapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E09543C-2F31-4F54-8291-CF40A2C8BFD3}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\utilities\\apiutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\utilities\\apiutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\repository\\repofactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\repository\\repofactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\utilities\\fileutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\utilities\\fileutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\models\\enumeration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\models\\enumeration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\assets\\no_image.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\assets\\no_image.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\datalayer\\models\\match.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BB2A78-E1F1-42CD-B610-30706FA200CC}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\models\\match.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\formsapp\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\assets\\star.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\assets\\star.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|c:\\users\\jan\\desktop\\algebra\\3.godina\\oop_net\\oop.net-janjedvaj\\oop.net-janjedvaj\\formsapp\\assets\\loading-gif.gif||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{F3E42D35-5570-4DE6-845F-C0AC9A96D4DE}|FormsApp\\FormsApp.csproj|solutionrelative:formsapp\\assets\\loading-gif.gif||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfirmWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\ConfirmWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\ConfirmWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\ConfirmWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\ConfirmWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T08:30:48.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConfirmWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\ConfirmWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\ConfirmWindow.xaml",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\ConfirmWindow.xaml",
+              "RelativeToolTip": "WpfApp\\ConfirmWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-01T08:24:39.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SettingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\SettingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\SettingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\SettingsWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\SettingsWindow.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAnwEAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T08:24:26.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConfirmForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\ConfirmForm.cs",
+              "RelativeDocumentMoniker": "FormsApp\\ConfirmForm.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\ConfirmForm.cs [Design]*",
+              "RelativeToolTip": "FormsApp\\ConfirmForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T20:08:07.576Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\FormUtils.cs",
+              "RelativeDocumentMoniker": "FormsApp\\FormUtils.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\FormUtils.cs",
+              "RelativeToolTip": "FormsApp\\FormUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T20:06:56.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAiwJcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T20:03:19.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerPicture.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\PlayerPicture.cs",
+              "RelativeDocumentMoniker": "WpfApp\\PlayerPicture.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\PlayerPicture.cs",
+              "RelativeToolTip": "WpfApp\\PlayerPicture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T20:03:08.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WpfApp\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\WpfApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "WpfApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T20:03:06.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Utilities\\FileUtils.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Utilities\\FileUtils.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Utilities\\FileUtils.cs",
+              "RelativeToolTip": "DataLayer\\Utilities\\FileUtils.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwCQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T19:50:05.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfigService.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Utilities\\ConfigService.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Utilities\\ConfigService.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Utilities\\ConfigService.cs",
+              "RelativeToolTip": "DataLayer\\Utilities\\ConfigService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T19:49:47.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Utilities\\ApiUtils.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Utilities\\ApiUtils.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Utilities\\ApiUtils.cs",
+              "RelativeToolTip": "DataLayer\\Utilities\\ApiUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T19:46:36.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Program.cs",
+              "RelativeDocumentMoniker": "FormsApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Program.cs",
+              "RelativeToolTip": "FormsApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T19:44:26.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "no_image.png",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Assets\\no_image.png",
+              "RelativeDocumentMoniker": "FormsApp\\Assets\\no_image.png",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Assets\\no_image.png",
+              "RelativeToolTip": "FormsApp\\Assets\\no_image.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-06-28T11:59:45.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "FormsApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\MainForm.cs",
+              "RelativeToolTip": "FormsApp\\MainForm.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAvwEoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:52:36.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Match.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Match.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Models\\Match.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Match.cs",
+              "RelativeToolTip": "DataLayer\\Models\\Match.cs",
+              "ViewState": "AgIAAFwBAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:52:10.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Languages.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Languages.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Models\\Languages.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Languages.cs",
+              "RelativeToolTip": "DataLayer\\Models\\Languages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:52:08.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Enumeration.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Enumeration.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Models\\Enumeration.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Enumeration.cs",
+              "RelativeToolTip": "DataLayer\\Models\\Enumeration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:52:02.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Categories.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Models\\Categories.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Models\\Categories.cs",
+              "RelativeToolTip": "DataLayer\\Models\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:52:01.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Settings.cs",
+              "RelativeDocumentMoniker": "FormsApp\\Settings.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Settings.cs [Design]",
+              "RelativeToolTip": "FormsApp\\Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:49:59.328Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "star.png",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Assets\\star.png",
+              "RelativeDocumentMoniker": "FormsApp\\Assets\\star.png",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Assets\\star.png",
+              "RelativeToolTip": "FormsApp\\Assets\\star.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-06-28T11:49:51.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "loading-gif.gif",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Assets\\loading-gif.gif",
+              "RelativeDocumentMoniker": "FormsApp\\Assets\\loading-gif.gif",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\Assets\\loading-gif.gif",
+              "RelativeToolTip": "FormsApp\\Assets\\loading-gif.gif",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-06-28T11:46:57.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.cs [Design - Croatian]",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "FormsApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\MainForm.cs [Design - Croatian]",
+              "RelativeToolTip": "FormsApp\\MainForm.cs [Design - Croatian]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:43:33.565Z",
+              "EditorCaption": " [Design - Croatian]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfirmForm.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\ConfirmForm.cs",
+              "RelativeDocumentMoniker": "FormsApp\\ConfirmForm.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\FormsApp\\ConfirmForm.cs*",
+              "RelativeToolTip": "FormsApp\\ConfirmForm.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:42:52.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RepoFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\RepoFactory.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Repository\\RepoFactory.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\RepoFactory.cs",
+              "RelativeToolTip": "DataLayer\\Repository\\RepoFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:39:39.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\IRepo.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Repository\\IRepo.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\IRepo.cs",
+              "RelativeToolTip": "DataLayer\\Repository\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:39:37.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\FileRepo.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Repository\\FileRepo.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\FileRepo.cs",
+              "RelativeToolTip": "DataLayer\\Repository\\FileRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wCoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:39:33.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApiRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\ApiRepo.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Repository\\ApiRepo.cs",
+              "ToolTip": "C:\\Users\\Jan\\Desktop\\ALGEBRA\\3.Godina\\OOP_NET\\OOP.NET-JanJedvaj\\OOP.NET-JanJedvaj\\DataLayer\\Repository\\ApiRepo.cs",
+              "RelativeToolTip": "DataLayer\\Repository\\ApiRepo.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T11:39:25.532Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
